@@ -1,0 +1,13 @@
+.idea/
+.venv/
+*.iml
+__pycache__/
+.DS_Store
+Thumbs.db
+.env
+venv/
+env/
+instance/
+*.db
+*.log
+app_secrets.py
